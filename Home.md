@@ -11,9 +11,9 @@ Após a instalação do **Android Studio** os projetos podem ser abertos.
 
 ## Como posso abrir os projetos?
 * **Primeiro faça o download/clone do projeto em sua máquina**. 
-* * Existe a opção de baixar somente o projeto compactado no formato .zip
+    * Existe a opção de baixar somente o projeto compactado no formato .zip
 * A inicialização dos projetos pode ser feita de duas maneiras: 
-1. Iniciar Android Studio -> (Na tela de Bem-vindo) Clique na opção de 'Abrir um projeto existente' -> escolha a pasta onde o projeto está -> Pressione Ok.
+1. Iniciar **Android Studio -> (Na tela de Bem-vindo) Clique na opção de 'Abrir um projeto existente' -> escolha a pasta onde o projeto está -> Pressione Ok**
 
 2. Clique no arquivo 'build.gradle' dentro da pasta do projeto. **Na primeira vez que é feito isso, pode ser que o sistema pergunte com qual programa você gostaria de usar para abrir.** Caso não ache na lista de programas listado, procure por mais aplicativos e vá até a pasta onde se encontra o executavel do Android Studio.
 
@@ -38,8 +38,8 @@ Há diversas razões para contribuir com um projeto **open source**. Algumas sã
 Não é preciso ter um conhecimento avançado com a plataforma Git, muitas vezes por ser algo novo temos receio de aprender por parecer dificil.
 
 * Para quem não está familiarizado, aconselho baixar o **Visual Code** e o **Git Desktop**
- * * Git Desktop: https://desktop.github.com/
- * * Visual Code: https://code.visualstudio.com/
+    * Git Desktop: https://desktop.github.com/
+    * Visual Code: https://code.visualstudio.com/
 
 * Primeiro, entre na sua conta no Github (Caso não tenha, crie uma);
 * Procure por esse projeto. Pode ser pelo nome ou o link de acesso;
