@@ -20,7 +20,7 @@ Após a instalação do **Android Studio** os projetos podem ser abertos.
  Usualmente costuma ficar: **C:\Program Files\Android\Android Studio\bin\Studio64.exe**
 
 ## Posso contribuir com o código?
-**Sim, com certeza!** Apesar de alguns projetos estarem feitos, não quer dizer que estão completos. Caso você deseje contribuir: Inserindo alguns código, comentando algum passo realizado no projeto ou alguma outra melhoria de performance por exemplo. Você pode fazer realizar a modificação na sua máquina e fazer um **commit** para esse projeto que irei verificar e aceitar ou não.
+**Sim, com certeza!** Apesar de alguns projetos prontos, isso não quer dizer que estão completos. Caso deseje contribuir: Inserindo alguns código, comentando algum passo-a-passo, ou alguma outra melhoria de performance por exemplo. Você pode fazer realizar a modificação na sua máquina e fazer um **commit** para esse projeto que irei verificar se irá ser aceito ou não.
 
 ## Por quê contribuir com o projeto?
 
